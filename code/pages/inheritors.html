@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>非遗传承人访谈与口述史记录</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* 传承人简介卡片 */
+        .inheritor-profile {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            background-color: #f8fafd;
+            border-left: 5px solid #1a4d80;
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 0 0 32px 0;
+            box-shadow: 0 2px 8px rgba(26,77,128,0.07);
+        }
+        .inheritor-avatar {
+            flex: 0 0 72px;
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background-color: #1a4d80;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .inheritor-info {
+            flex: 1;
+        }
+        .inheritor-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1a4d80;
+            margin-bottom: 6px;
+        }
+        .inheritor-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .inheritor-tag {
+            background-color: #e0ecf8;
+            color: #1a4d80;
+            font-size: 12px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        .inheritor-desc {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.85;
+        }
+
+        /* 访谈卡片（沿用 propagation-analysis 风格） */
+        .large-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin: 0 0 10px 0;
+        }
+        .large-card {
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            background-color: #f8fafd;
+            border-radius: 10px;
+            border: 1px solid #dce8f5;
+            border-left: 5px solid #1a4d80;
+            text-decoration: none;
+            transition: all 0.3s;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(26,77,128,0.07);
+        }
+        .large-card:hover {
+            background-color: #edf2fa;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(26,77,128,0.15);
+        }
+        .card-header {
+            background: linear-gradient(90deg, #1a4d80 0%, #2261a0 100%);
+            padding: 14px 26px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .card-header-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: rgba(255,255,255,0.65);
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        .card-header-tag {
+            font-size: 12px;
+            color: rgba(255,255,255,0.8);
+            background-color: rgba(255,255,255,0.15);
+            padding: 3px 10px;
+            border-radius: 20px;
+        }
+        .card-body {
+            padding: 22px 26px 20px 26px;
+        }
+        .large-card-title {
+            color: #1a4d80;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+        .large-card-text {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.85;
+            margin: 0 0 14px 0;
+        }
+        .card-meta {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+        .card-meta-item {
+            font-size: 13px;
+            color: #888;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .card-arrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            color: #1a4d80;
+            font-weight: 600;
+            border: 1px solid #1a4d80;
+            border-radius: 4px;
+            padding: 4px 12px;
+            transition: all 0.2s;
+        }
+        .large-card:hover .card-arrow {
+            background-color: #1a4d80;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="../index.html">首页</a>
+            <a href="erhu-digital-ethnography.html">数字民族志</a>
+            <a href="erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <div class="side-nav">
+        <div class="side-nav-group">
+            <div class="side-nav-label">宣传</div>
+            <a href="technique-intro.html">技艺介绍</a>
+            <a href="inheritors.html">传承人访谈</a>
+            <a href="performances.html">实践演出</a>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+            <h1 class="page-title">非遗传承人访谈与口述史记录</h1>
+
+            <div>
+                <h2 class="section-title">访谈对象简介</h2>
+                <div class="inheritor-profile">
+                    <div class="inheritor-avatar">吕</div>
+                    <div class="inheritor-info">
+                        <div class="inheritor-name">吕建华</div>
+                        <div class="inheritor-tags">
+                            <span class="inheritor-tag">京作二胡非遗代表性传承人</span>
+                            <span class="inheritor-tag">民族弓弦乐器制作名师</span>
+                            <span class="inheritor-tag">中国民族管弦乐学会乐器改革制作专业委员会副秘书长</span>
+                            <span class="inheritor-tag">中国乐器协会理事</span>
+                        </div>
+                        <p class="inheritor-desc">吕建华老师是京作二胡传统制作技艺非遗代表性传承人，民族弓弦乐器制作名师。自1980年从制作琵琶起步，1983年转学二胡制作，长期与王国潼、赵寒阳等演奏名家深度合作，1991年入沈阳音乐学院系统学习提琴制作，1995年起职业制琴至今，是当代京作二胡制作技艺的重要坚守者与传播者。</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="section-title">访谈记录</h2>
+                <p class="content-text">研究者对吕建华老师进行了两次深度访谈，系统记录了京作二胡的历史渊源、技艺特色、传承脉络、当代困境以及数字化传承的态度与实践，形成完整的口述史资料。</p>
+
+                <div class="large-cards">
+                    <a href="interview-1.html" class="large-card">
+                        <div class="card-header">
+                            <span class="card-header-num">INTERVIEW 01</span>
+                            <span class="card-header-tag">历史渊源 · 技艺特色 · 传承脉络</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="large-card-title">第一次访谈：京作二胡的历史、技艺与传承</div>
+                            <div class="card-meta">
+                                <span class="card-meta-item">📍 访谈主题：历史渊源、技艺特色、传承脉络</span>
+                            </div>
+                            <p class="large-card-text">聚焦京作二胡的历史渊源与流派特征，从清代宫廷匠人入京、琉璃厂作坊谱系形成，到二十世纪北京民族乐器厂整合，再到非遗申报。同时深入探讨京作与南方流派的音色、形制与选材差异，以及当代传承所面临的文献缺失、工业化冲击等核心困境。</p>
+                            <span class="card-arrow">查看详情 →</span>
+                        </div>
+                    </a>
+
+                    <a href="interview-2.html" class="large-card">
+                        <div class="card-header">
+                            <span class="card-header-num">INTERVIEW 02</span>
+                            <span class="card-header-tag">传承模式 · 数字赋能</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="large-card-title">第二次访谈：传承模式与数字赋能（2026年3月）</div>
+                            <div class="card-meta">
+                                <span class="card-meta-item">📍 访谈主题：传承模式、数字化传承路径</span>
+                            </div>
+                            <p class="large-card-text">聚焦京作二胡制作技艺的传承模式与数字化发展路径。吕老师详述了从学艺经历到带徒授艺的师徒制实践，并就数字化建档、线上传播及数字博物馆建设表达了高度开放的态度，同时对乐器"精气神"的物理在场属性提出了清醒认识。</p>
+                            <span class="card-arrow">查看详情 →</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

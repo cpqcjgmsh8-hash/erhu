@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二胡艺术的数字民族志记录</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* 页面介绍 */
+        .page-intro {
+            text-align: center;
+            padding: 10px 20px 30px;
+        }
+        .page-intro .page-title {
+            margin-bottom: 14px;
+        }
+        .page-intro-desc {
+            max-width: 760px;
+            margin: 0 auto;
+            font-size: 15px;
+            color: #555;
+            line-height: 2.0;
+            text-align: justify;
+            text-indent: 2em;
+        }
+
+        /* 子页面卡片网格 */
+        .subpage-grid {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+        .subpage-card {
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #dce8f5;
+            text-decoration: none;
+            background-color: #fff;
+            transition: all 0.25s;
+            box-shadow: 0 2px 8px rgba(26,77,128,0.06);
+        }
+        .subpage-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 28px rgba(26,77,128,0.15);
+            border-color: #b8cce8;
+        }
+        .subpage-card-img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background-color: #d0dce8;
+        }
+        .subpage-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+        .subpage-card:hover .subpage-card-img img {
+            transform: scale(1.04);
+        }
+        .subpage-card-body {
+            padding: 16px 18px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+        .subpage-card-num {
+            font-size: 11px;
+            font-weight: 700;
+            color: #9ab5d0;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+        .subpage-card-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1a4d80;
+            line-height: 1.5;
+        }
+        .subpage-card-desc {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.75;
+            flex: 1;
+        }
+        .subpage-card-tag {
+            display: inline-block;
+            font-size: 11px;
+            color: #1a4d80;
+            background-color: #e8f0f8;
+            padding: 2px 8px;
+            border-radius: 3px;
+            align-self: flex-start;
+        }
+        .subpage-card-btn {
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 13px;
+            color: #1a4d80;
+            font-weight: 600;
+            border: 1px solid #1a4d80;
+            border-radius: 4px;
+            padding: 6px 14px;
+            align-self: flex-start;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+        .subpage-card:hover .subpage-card-btn {
+            background-color: #1a4d80;
+            color: #fff;
+        }
+        @media (max-width: 640px) {
+            .subpage-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="../index.html">首页</a>
+            <a href="erhu-digital-ethnography.html">数字民族志</a>
+            <a href="erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+
+            <!-- 页面介绍 -->
+            <div class="page-intro">
+                <h1 class="page-title">二胡艺术的数字民族志记录</h1>
+                <p class="page-intro-desc">数字民族志是一种结合传统民族志研究方法与数字技术的新兴研究范式，能够更加便捷地收集、整理和分析大量的文本、图像、音频和视频资料，为文化研究提供了新的可能性。本模块通过对二胡艺术进行系统的数字民族志研究，记录和分析二胡艺术的历史发展、文化内涵、传播路径等方面的内容，结合B站等线上社区的数据分析，全面呈现二胡艺术在当代社会的传承与发展状况。</p>
+            </div>
+
+            <!-- 子页面卡片 -->
+            <div class="subpage-grid">
+
+                <!-- 背景意义 -->
+                <a href="background-significance.html" class="subpage-card">
+                    <div class="subpage-card-img">
+                        <img src="../../resource/1.png" alt="背景意义">
+                    </div>
+                    <div class="subpage-card-body">
+                        <span class="subpage-card-num">study 01</span>
+                        <div class="subpage-card-title">背景意义</div>
+                        <p class="subpage-card-desc">从国家文化数字化战略出发，梳理政策演进脉络，分析京作二胡制作技艺在非遗活态传承中的定位与研究价值。</p>
+                        <span class="subpage-card-tag">政策背景</span>
+                        <span class="subpage-card-btn">前往阅读 →</span>
+                    </div>
+                </a>
+
+                <!-- 方法论 -->
+                <a href="methodology.html" class="subpage-card">
+                    <div class="subpage-card-img">
+                        <img src="../../resource/22.png" alt="方法论">
+                    </div>
+                    <div class="subpage-card-body">
+                        <span class="subpage-card-num">study 02</span>
+                        <div class="subpage-card-title">方法论</div>
+                        <p class="subpage-card-desc">综合采用数字民族志研究方法，结合B站视频数据采集、关键词共现分析、LDA主题建模及认知网络分析等方法展开系统研究。</p>
+                        <span class="subpage-card-tag">研究方法</span>
+                        <span class="subpage-card-btn">前往阅读 →</span>
+                    </div>
+                </a>
+
+                <!-- 文献综述 -->
+                <a href="literature-review.html" class="subpage-card">
+                    <div class="subpage-card-img">
+                        <img src="../../resource/5.png" alt="文献综述">
+                    </div>
+                    <div class="subpage-card-body">
+                        <span class="subpage-card-num">study 03</span>
+                        <div class="subpage-card-title">文献综述</div>
+                        <p class="subpage-card-desc">系统梳理非遗数字化传承、二胡艺术传播、数字民族志方法等相关领域的国内外研究现状与理论脉络。</p>
+                        <span class="subpage-card-tag">理论综述</span>
+                        <span class="subpage-card-btn">前往阅读 →</span>
+                    </div>
+                </a>
+
+                <!-- 传播路径分析 -->
+                <a href="propagation-analysis.html" class="subpage-card">
+                    <div class="subpage-card-img">
+                        <img src="../../resource/9.png" alt="传播路径分析">
+                    </div>
+                    <div class="subpage-card-body">
+                        <span class="subpage-card-num">study 04</span>
+                        <div class="subpage-card-title">传播路径分析</div>
+                        <p class="subpage-card-desc">针对哔哩哔哩平台，运用关键词共现与认知网络分析，揭示二胡艺术在数字社区中的传播规律与受众认知模式。</p>
+                        <span class="subpage-card-tag">传播研究</span>
+                        <span class="subpage-card-btn">前往阅读 →</span>
+                    </div>
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

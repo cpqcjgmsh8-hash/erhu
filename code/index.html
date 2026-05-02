@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二胡艺术数字民族志</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ===== 网站首页 ===== */
+        .page-wrapper {
+            padding-top: 70px;
+        }
+
+        /* --- Hero Banner 区 --- */
+        .hero-banner {
+            width: 100%;
+            aspect-ratio: 16 / 7;
+            max-height: 520px;
+            overflow: hidden;
+            position: relative;
+            background-color: #0d3a5c;
+        }
+        .hero-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        /* 叠加遮罩：顶部最深，向下渐淡，适配标题靠上的布局 */
+        .hero-banner::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(13, 58, 92, 0.75) 0%,
+                rgba(13, 58, 92, 0.45) 45%,
+                rgba(13, 58, 92, 0.2) 100%
+            );
+            pointer-events: none;
+        }
+        /* Banner 标题文字：居中偏上 */
+        .hero-banner-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -55%);
+            z-index: 2;
+            text-align: center;
+            padding: 0 20px;
+            width: 100%;
+            max-width: 900px;
+        }
+        .hero-banner-text .project-badge {
+            display: inline-block;
+            background-color: rgba(255,255,255,0.18);
+            color: rgba(255,255,255,0.9);
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            padding: 6px 22px;
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.3);
+            margin-bottom: 20px;
+        }
+        .hero-banner-text h1 {
+            font-size: 46px;
+            font-weight: bold;
+            color: #fff;
+            line-height: 1.4;
+            margin-bottom: 12px;
+            text-shadow: 0 3px 12px rgba(0,0,0,0.4);
+            letter-spacing: 2px;
+        }
+        .hero-banner-text p {
+            font-size: 20px;
+            color: rgba(255,255,255,0.9);
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        /* --- 内容主体 --- */
+        .main-content {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 50px 30px 60px;
+        }
+
+        /* --- 通用区块标题栏 --- */
+        .block-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 22px;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #1a4d80;
+        }
+        .block-header h2 {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1a4d80;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .block-header h2::before {
+            content: '';
+            display: inline-block;
+            width: 5px;
+            height: 20px;
+            background-color: #1a4d80;
+            border-radius: 3px;
+        }
+        .block-header a.more-link {
+            color: #1a4d80;
+            font-size: 13px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .block-header a.more-link:hover {
+            text-decoration: underline;
+        }
+
+        /* --- 重点关注卡片（横向三列） --- */
+        .focus-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-bottom: 50px;
+        }
+        .focus-card {
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #dce8f5;
+            text-decoration: none;
+            background-color: #f8fafd;
+            transition: all 0.25s;
+            box-shadow: 0 2px 8px rgba(26,77,128,0.06);
+        }
+        .focus-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 28px rgba(26,77,128,0.15);
+            border-color: #b8cce8;
+        }
+        .focus-card-img {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background-color: #d0dce8;
+        }
+        .focus-card-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
+        .focus-card:hover .focus-card-img img {
+            transform: scale(1.04);
+        }
+        .focus-card-body {
+            padding: 16px 18px 18px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .focus-card-tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            color: #1a4d80;
+            background-color: #e0ecf8;
+            padding: 2px 8px;
+            border-radius: 3px;
+            margin-bottom: 8px;
+            align-self: flex-start;
+        }
+        .focus-card-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #1a4d80;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+        .focus-card-desc {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.75;
+            flex: 1;
+            margin-bottom: 12px;
+        }
+        .focus-card-link {
+            font-size: 13px;
+            color: #1a4d80;
+            font-weight: 600;
+            text-decoration: none;
+            align-self: flex-start;
+        }
+        .focus-card-link::after {
+            content: ' →';
+        }
+        .focus-card:hover .focus-card-link {
+            text-decoration: underline;
+        }
+
+        /* --- 两栏模块区 --- */
+        .two-col-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+            margin-bottom: 40px;
+        }
+        .col-block {
+            background-color: #f8fafd;
+            border-radius: 10px;
+            border: 1px solid #dce8f5;
+            overflow: hidden;
+        }
+        .col-block-header {
+            background: linear-gradient(90deg, #1a4d80, #2261a0);
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .col-block-header h3 {
+            color: #fff;
+            font-size: 15px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .col-block-header h3::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 16px;
+            background-color: rgba(255,255,255,0.6);
+            border-radius: 2px;
+        }
+        .col-block-header a {
+            color: rgba(255,255,255,0.8);
+            font-size: 12px;
+            text-decoration: none;
+        }
+        .col-block-header a:hover {
+            color: #fff;
+        }
+        .col-block-body {
+            padding: 16px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+        .col-block-body a {
+            display: flex;
+            align-items: baseline;
+            gap: 8px;
+            padding: 9px 0;
+            color: #444;
+            text-decoration: none;
+            font-size: 14px;
+            border-bottom: 1px dashed #e0e8f2;
+            transition: color 0.2s, padding-left 0.2s;
+        }
+        .col-block-body a:last-child {
+            border-bottom: none;
+        }
+        .col-block-body a::before {
+            content: '·';
+            color: #1a4d80;
+            font-size: 18px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .col-block-body a:hover {
+            color: #1a4d80;
+            padding-left: 5px;
+        }
+
+        /* --- 响应式 --- */
+        @media (max-width: 900px) {
+            .focus-cards { grid-template-columns: repeat(2, 1fr); }
+            .two-col-section { grid-template-columns: 1fr; }
+            .hero-banner-text h1 { font-size: 36px; }
+        }
+        @media (max-width: 600px) {
+            .focus-cards { grid-template-columns: 1fr; }
+            .hero-banner-text {
+                top: 50%;
+                transform: translate(-50%, -50%);
+            }
+            .hero-banner-text .project-badge { font-size: 11px; padding: 4px 14px; margin-bottom: 12px; }
+            .hero-banner-text h1 { font-size: 26px; letter-spacing: 1px; }
+            .hero-banner-text p { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="index.html">首页</a>
+            <a href="pages/erhu-digital-ethnography.html">数字民族志</a>
+            <a href="pages/erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+
+        <!-- Hero Banner -->
+        <div class="hero-banner">
+            <img src="../resource/17.png" alt="首页Banner">
+            <div class="hero-banner-text">
+                <div class="project-badge">研究项目</div>
+                <h1>文化数字化战略下非遗活态传承的路径研究</h1>
+                <p>——基于北京市二胡艺术社区实践研究</p>
+            </div>
+        </div>
+
+        <!-- 内容主体 -->
+        <div class="main-content">
+
+            <!-- 重点关注 -->
+            <div class="block-header">
+                <h2>重点关注</h2>
+            </div>
+            <div class="focus-cards">
+
+                <a href="pages/propagation-analysis.html" class="focus-card">
+                    <div class="focus-card-img">
+                        <img src="../resource/18.png" alt="传播路径分析">
+                    </div>
+                    <div class="focus-card-body">
+                        <span class="focus-card-tag">传播研究</span>
+                        <div class="focus-card-title">B站二胡艺术传播路径分析</div>
+                        <p class="focus-card-desc">基于关键词共现分析与LDA主题建模，对B站二胡相关视频进行系统性主题聚类，揭示平台内容生态分布规律。</p>
+                        <span class="focus-card-link">查看详情</span>
+                    </div>
+                </a>
+
+                <a href="pages/inheritors.html" class="focus-card">
+                    <div class="focus-card-img">
+                        <img src="../resource/20.png" alt="传承人口述史">
+                    </div>
+                    <div class="focus-card-body">
+                        <span class="focus-card-tag">口述史</span>
+                        <div class="focus-card-title">京作二胡传承人口述史</div>
+                        <p class="focus-card-desc">通过对非遗代表性传承人吕建华老师两次深度访谈，系统记录京作二胡的历史沿革、技艺特色与数字化传承态度。</p>
+                        <span class="focus-card-link">查看详情</span>
+                    </div>
+                </a>
+
+                <a href="pages/technique-intro.html" class="focus-card">
+                    <div class="focus-card-img">
+                        <img src="../resource/21.png" alt="制作技艺">
+                    </div>
+                    <div class="focus-card-body">
+                        <span class="focus-card-tag">技艺介绍</span>
+                        <div class="focus-card-title">京作二胡制作技艺历史沿革</div>
+                        <p class="focus-card-desc">从琵琶制作到专业作坊制传承体系的演进历程，揭示传统师徒授受与现代审美、演奏需求之间的调适路径。</p>
+                        <span class="focus-card-link">查看详情</span>
+                    </div>
+                </a>
+
+            </div>
+
+            <!-- 两栏模块 -->
+            <div class="two-col-section">
+
+                <div class="col-block">
+                    <div class="col-block-header">
+                        <h3>数字民族志</h3>
+                    </div>
+                    <div class="col-block-body">
+                        <a href="pages/erhu-digital-ethnography.html">二胡艺术的数字民族志记录</a>
+                        <a href="pages/background-significance.html">背景意义</a>
+                        <a href="pages/methodology.html">方法论</a>
+                        <a href="pages/literature-review.html">文献综述</a>
+                        <a href="pages/propagation-analysis.html">传播路径分析</a>
+                        <a href="pages/keyword-analysis.html">基于关键词的主题分析</a>
+                        <a href="pages/cognitive-network.html">五类主题视频的认知网络分析</a>
+                    </div>
+                </div>
+
+                <div class="col-block">
+                    <div class="col-block-header">
+                        <h3>京作二胡制作技艺</h3>
+                    </div>
+                    <div class="col-block-body">
+                        <a href="pages/erhu-promotion.html">非遗宣传与保护</a>
+                        <a href="pages/technique-intro.html">技艺介绍</a>
+                        <a href="pages/inheritors.html">传承人访谈</a>
+                        <a href="pages/performances.html">实践演出</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>基于关键词的主题分析</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="../index.html">首页</a>
+            <a href="erhu-digital-ethnography.html">数字民族志</a>
+            <a href="erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <a href="propagation-analysis.html" class="float-return">← 返回传播路径分析</a>
+
+    <div class="side-nav">
+        <div class="side-nav-group">
+            <div class="side-nav-label">数字民族志</div>
+            <a href="background-significance.html">背景意义</a>
+            <a href="methodology.html">方法论</a>
+            <a href="literature-review.html">文献综述</a>
+            <a href="propagation-analysis.html">传播路径分析</a>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+            <h1 class="page-title">基于关键词的主题分析</h1>
+            <div>
+                <h2 class="section-title">分析方法:隐含狄利克雷分布</h2>
+                <p class="content-text">隐含狄利克雷分布（Latent Dirichlet Allocation，LDA），是一种主题模型，它可以将文档集中每篇文档的主题按照概率分布的形式给出。LDA模型将文档视为主题的混合，将主题视为关键词的概率分布，无需人工标注即可挖掘关键词之间的语义关联。适用于发现大规模关键词数据中的隐含模式，为内容分类、趋势分析提供数据支撑，是一种高效的无监督学习方法。本文将遵循图7所示逻辑，依据数据预处理-词典和语料库构建-LAD模型建立-模型评估-主题可视化-结果解释的实践范式，利用LDA模型对视频关键词进行文本挖掘。</p>
+                <img src="../../resource/7.png" alt="LDA建模过程" class="center-img">
+                <h2 class="section-title">研究对象选取</h2>
+                <p class="content-text">研究者以二胡作为关键词在b站上进行搜索，共得到1008条检索结果。研究者将其用最多点击进行排序，选取前100条视频，排除分集视频（无法进行爬取），共95条视频，获取了这95条视频的全部公开信息，包括UP主、UP主id、精确播放数、历史累计弹幕数、点赞数、投硬币枚数、收藏人数、转发人数、发布时间、视频时长、视频简介、作者简介、视频aid、标签。</p>
+                <img src="../../resource/8.png" alt="b站截取字段" class="center-img">
+                <h2>关键词共现图谱</h2>
+                <p class="content-text">研究者将处理好的b站视频关键词数据进行共现分析，并可视化共现结果，以揭示该社群领域的核心话题结构、讨论热点及潜在的知识关联。</p>
+                <img src="../../resource/9.png" alt="关键词共现图谱" class="center-img">
+                <p class="content-text">通过关键词共现图谱可看出，b站已经形成了以民乐为中心的创作社群。但该共现结果无法具体反映出具体的聚焦点。因此，本研究将建立LDA模型进一步研究</p>
+            </div>
+            <div>
+                <h2 class="section-title">LDA主题建模结果</h2>
+                <p class="content-text">下表为LDA主题建模结果。B站关于二胡艺术的相关视频共被分为5类。</p>
+               
+                 <div class="table-wrapper" style="margin: 20px 0;">
+                    <table class="dimension-table">
+                        <thead>
+                            
+                            <tr>
+                                <th>序号</th><th>主题名称</th><th colspan="2">关键词（部分代表性词汇）</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>游戏音乐</td><td colspan="2">铁道, 星穹, 崩坏, 激励, 原神, 水龙吟, 琵琶, 中国, 发现</td></tr>
+                            <tr><td>2</td><td>器乐演奏</td><td colspan="2">演奏, 挑战赛, 发现, 古筝, 小提琴, 梁祝, 第六期, 高光, 时刻, 纯音乐</td></tr>
+                            <tr><td>3</td><td>文化输出</td><td colspan="2">音乐, 文化, 发现, 神话, 挑战赛, 输出, 国风, 街头, 分享, 美丽</td></tr>
+                            <tr><td>4</td><td>经典曲目</td><td colspan="2">发现, 中国, 唢呐, 赛马, 乐评, 闲游, 尘世, 盘点, 音乐</td></tr>
+                            <tr><td>5</td><td>娱乐创作</td><td colspan="2">搞笑, 动画, 创作, 发现, 沙雕, 必剪, 日常, 生活, 视频, 音乐</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="content-text">游戏音乐主题主要体现游戏音乐与民族乐器的创新融合，该主题视频常选取《原神》《崩坏：星穹铁道》等热门游戏音乐，通过二胡、琵琶等传统乐器进行游戏角色曲目改编、国风配乐重制等演奏，体现了数字时代传统文化元素的现代化表达。这类内容既保留了游戏原声的电子质感，又融入了民族乐器的独特韵味，拓展了游戏衍生内容的创作边界，也为传统民乐注入了新的生命力，吸引了大量年轻受众关注。</p>
+                <p class="content-text">器乐演奏主题多为专业器乐的演奏，古筝、小提琴等多类民族乐器与二胡进行协同进行演出。这类视频不只局限于经典作品的演奏，也对一些现代作品加以改编演奏。注重演奏技巧的展示与音乐情感的传达，创作者在保持古典音乐严谨性的同时，融入现代编曲理念，使传统乐器焕发新的艺术感染力。该主题不仅为专业演奏者提供了展示平台，也为观众构建了系统了解器乐艺术的窗口，促进了经典音乐在当代的传播与普及。</p>
+                <p class="content-text">文化输出主题突出音乐作为文化载体的传播功能，以“国风”音乐为核心，通过街头表演、跨国合作等形式实现“文化输出”。内容涵盖中国传统神话元素的现代音乐改编，以及中外音乐风格的创新融合，体现了文化自信与开放包容的双重特质。该类内容展现了中国传统文化的独特魅力，也体现了全球化语境下的文化交流与对话，成为向世界讲述中国故事的重要艺术形式。</p>
+                <p class="content-text">经典曲目主题专注于传统民乐的经典传承，常以二胡独奏形式演绎《赛马》等标志性曲目。内容也包含了专业人士对二胡曲目的解读，通过对经典作品的深入分析，展现民乐艺术的深厚底蕴。这类视频不仅服务于民乐爱好者的艺术需求，更致力于在年轻群体中传播民乐文化，推动传统艺术在数字时代的可持续发展。</p>
+                <p class="content-text">娱乐创作主题体现音乐内容的娱乐化创作趋势，以“搞笑”“沙雕”为特色，通过“必剪”等创作工具制作轻松幽默的音乐视频。内容涵盖日常生活场景的音乐改编、动画配音创作等形式，将音乐元素与喜剧效果巧妙结合。这类创作弱化了音乐的专业性要求，强调内容的趣味性和传播性，通过“日常”“生活”等贴近受众的题材引发共鸣。创作者善于运用网络流行语和热点话题，以音乐为载体传递快乐情绪，既满足了受众的娱乐需求，也展现了音乐在减压和社交方面的功能，形成了独特的轻量化音乐内容生态。</p>
+            </div>
+            <div class="card-nav">
+                <a href="propagation-analysis.html">← 返回传播路径分析</a>
+                <a href="cognitive-network.html">五类主题视频的认知网络分析 →</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

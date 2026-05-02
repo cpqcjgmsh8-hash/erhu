@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>实践演出 — 二胡艺术数字民族志</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .page-wrapper {
+            padding-top: 70px;
+        }
+        .main-content {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 50px 30px 70px;
+        }
+        .page-title {
+            text-align: center;
+            font-size: 28px;
+            color: #1a4d80;
+            margin-bottom: 8px;
+        }
+        .page-subtitle {
+            text-align: center;
+            font-size: 15px;
+            color: #888;
+            margin-bottom: 40px;
+        }
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #1a4d80, #3a8fd4);
+            margin: 0 auto 36px;
+            border-radius: 2px;
+        }
+
+        /* 演出信息卡片 */
+        .event-meta {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 36px;
+            flex-wrap: wrap;
+        }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 14px;
+            color: #555;
+            background: #f0f5fb;
+            padding: 7px 14px;
+            border-radius: 6px;
+        }
+        .meta-icon {
+            font-size: 16px;
+        }
+
+        /* 正文段落 */
+        .article-text {
+            font-size: 15.5px;
+            color: #333;
+            line-height: 2;
+            margin-bottom: 32px;
+            text-align: justify;
+        }
+        .article-text p {
+            margin-bottom: 18px;
+            text-indent: 2em;
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, #f0f5fb, #e8f0fa);
+            border-left: 4px solid #1a4d80;
+            border-radius: 0 8px 8px 0;
+            padding: 18px 22px;
+            margin: 28px 0;
+            font-size: 15px;
+            color: #1a4d80;
+            line-height: 1.8;
+        }
+
+        /* 图片展示区 */
+        .photo-section {
+            margin: 40px 0;
+        }
+        .photo-section-title {
+            font-size: 17px;
+            font-weight: bold;
+            color: #1a4d80;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .photo-section-title::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 18px;
+            background-color: #1a4d80;
+            border-radius: 2px;
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+        .photo-grid img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #dce8f5;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        .photo-grid img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 20px rgba(26,77,128,0.18);
+        }
+
+        /* 意义总结 */
+        .conclusion-box {
+            background: #fff;
+            border: 1px solid #dce8f5;
+            border-radius: 10px;
+            padding: 28px 30px;
+            margin-top: 40px;
+            box-shadow: 0 2px 12px rgba(26,77,128,0.06);
+        }
+        .conclusion-box h3 {
+            font-size: 17px;
+            color: #1a4d80;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .conclusion-box h3::before {
+            content: '✓';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 22px;
+            height: 22px;
+            background-color: #1a4d80;
+            color: #fff;
+            border-radius: 50%;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+        .conclusion-box p {
+            font-size: 15px;
+            color: #444;
+            line-height: 1.9;
+            text-indent: 2em;
+        }
+
+        @media (max-width: 700px) {
+            .photo-grid { grid-template-columns: 1fr; }
+            .photo-grid img { aspect-ratio: 16 / 9; }
+            .main-content { padding: 30px 16px 50px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="../index.html">首页</a>
+            <a href="erhu-digital-ethnography.html">数字民族志</a>
+            <a href="erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <div class="side-nav">
+        <div class="side-nav-group">
+            <div class="side-nav-label">宣传</div>
+            <a href="technique-intro.html">技艺介绍</a>
+            <a href="inheritors.html">传承人访谈</a>
+            <a href="performances.html" class="active">实践演出</a>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+
+            <h1 class="page-title">实践演出</h1>
+            <p class="page-subtitle">社区公益讲座与线下演出记录</p>
+            <div class="divider"></div>
+
+            <!-- 演出基本信息 -->
+            <div class="event-meta">
+                <div class="meta-item">
+                    <span class="meta-icon">📅</span>
+                    <span>2026年3月</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-icon">📍</span>
+                    <span>北京市方庄社区</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-icon">🎻</span>
+                    <span>京作二胡技艺展示与演奏</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-icon">👥</span>
+                    <span>社区居民、二胡爱好者</span>
+                </div>
+            </div>
+
+            <!-- 正文内容 -->
+            <div class="article-text">
+                <p>
+                    社区公益讲座与演出实践，是京作二胡制作技艺走出作坊、走向公众的重要路径。与线上视频传播相比，线下活动能够提供真实的听觉体验、可视的乐器形制展示以及面对面的情感交流，这种"在场性"是数字化手段难以完全替代的核心优势。
+                </p>
+                <p>
+                    2026年3月，由京作二胡传统制作技艺代表性传承人吕建华老师牵头，在北京市方庄社区举办了主题为"世纪弦音·匠心京韵"的公益讲座与演出活动。本次活动系统梳理了二胡自唐代奚琴至今的历史发展脉络，并结合京作二胡的形制特点与制作工艺，为社区居民呈现了一场兼具学术深度与艺术感染力的文化体验。
+                </p>
+                <div class="highlight-box">
+                    <strong>活动主题：</strong>世纪弦音·匠心京韵——京作二胡的历史、技艺与音色之美<br>
+                    <strong>核心目标：</strong>让社区居民近距离接触京作二胡，增强对非遗技艺的文化认同感
+                </div>
+                <p>
+                    讲座部分，吕老师以二胡的千年演进为线索，从唐代奚琴的雏形讲起，历经宋元嵇琴、明清二弦胡琴，直至近现代二胡在刘天华等音乐家的推动下完成专业化转型。在此基础上，吕老师重点介绍了京作二胡作为北方制作流派的代表，如何在清代宫廷乐师南迁的历史背景下，于北京琉璃厂、打磨厂一带形成独特的制作谱系，并最终以"文胜斋"等早期作坊为起点，发展出一套以宫廷审美为核心、以粗犷饱满音色为标识的技艺体系。
+                </p>
+                <p>
+                    演出环节，吕老师及特邀演奏者使用京作二胡现场演奏了多个历史时期的代表性曲目。从表现江南水乡的柔美旋律，到展现北方草原辽阔气息的豪迈乐章，再到当代民族管弦乐作品中的精彩独奏段落，不同风格的曲目充分展示了京作二胡音色的包容性及其在各类音乐语境中的表现力。现场居民凝神聆听，不时报以热烈掌声。
+                </p>
+                <p>
+                    互动环节是本次活动的亮点之一。演出结束后，居民们被邀请上台近距离观察京作二胡的琴筒、琴头、琴托等部件，吕老师逐一讲解方圆八角琴筒的声学原理、如意头琴头的文化寓意，以及缅甸红木与蟒皮复合振动系统对音色的影响。许多居民首次如此近距离地接触一把专业二胡，对京作二胡的工艺精细度和声音品质表示由衷赞叹，现场气氛热烈而温馨。
+                </p>
+                <p>
+                    本次活动还吸引了部分青少年参与。吕老师在讲解中特别注重与年轻听众的互动，以通俗易懂的语言解释二胡制作中的物理声学原理，并鼓励有兴趣的青少年走近民族乐器、了解非遗文化。这种面向下一代的文化播种，正是非遗传承可持续发展的关键环节。
+                </p>
+            </div>
+
+            <!-- 现场图片 -->
+            <div class="photo-section">
+                <div class="photo-section-title">现场图片记录</div>
+                <div class="photo-grid">
+                    <img src="../../resource/24.png" alt="讲座现场">
+                    <img src="../../resource/25.png" alt="演奏环节">
+                    <img src="../../resource/26.png" alt="居民互动">
+                </div>
+            </div>
+
+            <!-- 活动意义 -->
+            <div class="conclusion-box">
+                <h3>活动意义与启示</h3>
+                <p>
+                    方庄社区"世纪弦音·匠心京韵"讲座与演出活动证明，线下沉浸式体验在非遗传播中具有不可替代的独特价值。居民在与京作二胡的真实接触中，不仅获得了感官上的审美愉悦，更建立起对非遗技艺的文化认同感与情感联结。这种基于"在场性"的传播方式，恰可与线上数字化传播形成互补——短视频平台负责广覆盖与兴趣激发，而线下活动则负责深度体验与情感沉淀，两者协同构成非遗活态传承的完整路径。
+                </p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

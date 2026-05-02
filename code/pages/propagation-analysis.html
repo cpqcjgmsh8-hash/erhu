@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二胡艺术传播路径分析</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* ===== 卡片区域增强样式 ===== */
+
+        .large-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            margin: 24px 0 10px 0;
+        }
+
+        .large-card {
+            display: flex;
+            flex-direction: column;
+            padding: 0;
+            background-color: #f8fafd;
+            border-radius: 10px;
+            border: 1px solid #dce8f5;
+            border-left: 5px solid #1a4d80;
+            text-decoration: none;
+            transition: all 0.3s;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(26, 77, 128, 0.07);
+        }
+
+        .large-card:hover {
+            background-color: #edf2fa;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 22px rgba(26, 77, 128, 0.15);
+        }
+
+        /* 图片区：16:9 比例 */
+        .card-img-wrap {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            background-color: #d8e5f3;
+        }
+
+        .card-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .large-card:hover .card-img-wrap img {
+            transform: scale(1.03);
+        }
+
+        /* 文字区 */
+        .card-body {
+            padding: 22px 26px 20px 26px;
+        }
+
+        .large-card-title {
+            color: #1a4d80;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+
+        .large-card-text {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.85;
+            margin: 0 0 14px 0;
+        }
+
+        .card-arrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 13px;
+            color: #1a4d80;
+            font-weight: 600;
+            border: 1px solid #1a4d80;
+            border-radius: 4px;
+            padding: 4px 12px;
+            transition: all 0.2s;
+        }
+
+        .large-card:hover .card-arrow {
+            background-color: #1a4d80;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <nav class="top-nav">
+        <span class="nav-title">二胡艺术数字民族志</span>
+        <div class="nav-buttons">
+            <a href="../index.html">首页</a>
+            <a href="erhu-digital-ethnography.html">数字民族志</a>
+            <a href="erhu-promotion.html">宣传</a>
+        </div>
+    </nav>
+
+    <div class="side-nav">
+        <div class="side-nav-group">
+            <div class="side-nav-label">数字民族志</div>
+            <a href="background-significance.html">背景意义</a>
+            <a href="methodology.html">方法论</a>
+            <a href="literature-review.html">文献综述</a>
+            <a href="propagation-analysis.html">传播路径分析</a>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="page-content">
+            <h1 class="page-title">针对哔哩哔哩平台的二胡艺术传播路径分析</h1>
+
+            <div>
+                <h2 class="section-title">引言</h2>
+                <p class="content-text">2025年7月，中国互联网络信息中心发布了第56次《中国互联网络发展状况统计报告》，报告中指出，截至2025年6月，我国网民规模达11.23亿人，互联网普及率达79.7%。这不仅标志着我国数字化进程迈入普及阶段，也为以内容为核心驱动的在线社区平台提供了庞大的用户基础与活跃的市场环境。</p>
+                <p class="content-text">哔哩哔哩（后文简称B站）作为中国知名综合性视频社区，最初以动画、游戏内容起家，如今其内容生态覆盖动画、游戏、影视、科技、生活、知识等20余个分区，吸引了大量年轻网民，成为兼具文化影响力与商业价值的关键网络节点。因此，研究B站中二胡艺术传播情况，对理解二胡艺术在网络社区中的传承路径具有重要意义。</p>
+                <p class="content-text">为探究B站视频中关于二胡艺术相关视频的主题和内容分布，本研究采取关键词共现分析和隐含狄利克雷分布主题模型分析的方式，对B站视频主要包含的主题进行探究，并凝练出5个最具有代表性的视频主题。在此基础上，为探究网络社区受众对有关二胡艺术的不同传播形式的认知反馈，理解公众对二胡艺术的关注焦点、理解路径和意义建构模式，从而精准把握数字化传播中的认知规律与接受效果，优化二胡艺术传播策略。本研究选取五类典型视频，并依据认知编码框架对视频评论作认知网络分析，以期发现不同类型视频受众认知规律。</p>
+            </div>
+
+            <div class="large-cards">
+                <a href="keyword-analysis.html" class="large-card">
+                    <div class="card-img-wrap">
+                        <img src="../../resource/15.png" alt="基于关键词的主题分析">
+                    </div>
+                    <div class="card-body">
+                        <div class="large-card-title">基于关键词的主题分析</div>
+                        <p class="large-card-text">采用关键词共现分析与LDA隐含狄利克雷分布主题模型，对B站二胡相关视频进行系统性主题聚类，提炼出最具代表性的五大核心主题，揭示平台内容生态的分布规律。</p>
+                        <span class="card-arrow">查看详情 →</span>
+                    </div>
+                </a>
+
+                <a href="cognitive-network.html" class="large-card">
+                    <div class="card-img-wrap">
+                        <img src="../../resource/16.png" alt="五类主题视频的认知网络分析">
+                    </div>
+                    <div class="card-body">
+                        <div class="large-card-title">五类主题视频的认知网络分析</div>
+                        <p class="large-card-text">将二胡视频分为演奏表演、教学示范、乐器制作、文化访谈、学术研究五大类，构建观众认知网络，分析不同类型视频的传播效果和受众认知模式。</p>
+                        <span class="card-arrow">查看详情 →</span>
+                    </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
